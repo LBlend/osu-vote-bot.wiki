@@ -33,6 +33,11 @@ Om du setter en annen spiller på en plassering som du allerede har gitt noen, v
 
 ![Et eksempel på overskriving av plassering](https://i.imgur.com/7UdW5zu.png)
 
+# Fjern stemmer
+Om du vil fjerne alle stemmene dine, kan du skrive `o!fjernstemmer`
+
+![Eksempel på hva som skjer når du fjerner alle stemmene dine](https://i.imgur.com/wz0uKpL.png)
+
 # Annet
 Resultatet etter vi har gjort alle kommandoene som står i denne dokumentasjonen vil da se slik ut
 
